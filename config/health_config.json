@@ -1,0 +1,38 @@
+{
+  "endpoints": [
+    {
+      "name": "JSONPlaceholder (public demo)",
+      "url": "https://jsonplaceholder.typicode.com/todos/1",
+      "timeout": 5
+    },
+    {
+      "name": "HTTPBin health",
+      "url": "https://httpbin.org/status/200",
+      "timeout": 5
+    },
+    {
+      "name": "Internal API health (replace with your URL)",
+      "url": "http://localhost:8080/api/health",
+      "timeout": 3
+    }
+  ],
+  "required_env_vars": [
+    "HOME",
+    "PATH",
+    "FIREBASE_PROJECT_ID",
+    "TEST_ENV"
+  ],
+  "required_packages": [
+    "pandas",
+    "faker",
+    "openpyxl",
+    "requests",
+    "tabulate",
+    "colorama",
+    "firebase_admin"
+  ],
+  "disk_warn_pct": 80,
+  "disk_crit_pct": 90,
+  "cpu_warn_pct": 75,
+  "mem_warn_pct": 80
+}
